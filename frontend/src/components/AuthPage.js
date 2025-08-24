@@ -66,7 +66,7 @@ const AuthPage = () => {
               <div className="p-2 bg-white rounded-xl shadow-sm">
                 <img src="/coolpal-logo.png" alt="CoolPal" className="w-10 h-10" />
               </div>
-              <h1 className="text-3xl font-bold text-gradient">CoolPal</h1>
+              <h1 className="text-3xl font-bold text-gradient-red">CoolPal</h1>
             </div>
             
             <h2 className="text-4xl font-bold text-slate-800 mb-6 leading-tight">
