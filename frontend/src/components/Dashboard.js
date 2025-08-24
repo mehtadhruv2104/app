@@ -103,7 +103,7 @@ const Dashboard = () => {
                 <img src="/coolpal-logo.png" alt="CoolPal" className="w-8 h-8" />
               </div>
               <div>
-                <h1 className="text-2xl font-bold text-gradient">CoolPal</h1>
+                <h1 className="text-2xl font-bold text-gradient-red">CoolPal</h1>
                 <p className="text-sm text-slate-500">Welcome back, {user?.name}!</p>
               </div>
             </div>
