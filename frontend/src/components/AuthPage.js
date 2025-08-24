@@ -63,10 +63,10 @@ const AuthPage = () => {
         <div className="hidden lg:flex lg:w-1/2 flex-col justify-center p-12">
           <div className="max-w-lg">
             <div className="flex items-center space-x-3 mb-8">
-              <div className="p-3 bg-blue-600 rounded-xl">
-                <Target className="w-8 h-8 text-white" />
+              <div className="p-2 bg-white rounded-xl shadow-sm">
+                <img src="/coolpal-logo.png" alt="CoolPal" className="w-10 h-10" />
               </div>
-              <h1 className="text-3xl font-bold text-gradient">HabitFlow</h1>
+              <h1 className="text-3xl font-bold text-gradient">CoolPal</h1>
             </div>
             
             <h2 className="text-4xl font-bold text-slate-800 mb-6 leading-tight">
