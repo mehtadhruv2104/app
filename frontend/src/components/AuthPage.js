@@ -102,7 +102,7 @@ const AuthPage = () => {
             <CardHeader className="text-center pb-8">
               <div className="flex items-center justify-center space-x-2 mb-4 lg:hidden">
                 <img src="/coolpal-logo.png" alt="CoolPal" className="w-8 h-8" />
-                <CardTitle className="text-2xl text-gradient">CoolPal</CardTitle>
+                <CardTitle className="text-2xl text-gradient-red">CoolPal</CardTitle>
               </div>
               <CardDescription className="text-slate-600 text-lg">
                 Start building better habits today
