@@ -82,7 +82,6 @@ class HabitLog(BaseModel):
     date: str = Field(default_factory=lambda: datetime.now(timezone.utc).date().isoformat())
 
 class HabitLogCreate(BaseModel):
-    habit_id: str
     photo_data: Optional[str] = None
     notes: Optional[str] = None
 
