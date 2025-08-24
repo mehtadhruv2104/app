@@ -360,7 +360,7 @@ async def get_dashboard(current_user: User = Depends(get_current_user)):
 # Test route
 @api_router.get("/")
 async def root():
-    return {"message": "Habit Tracker API is running!"}
+    return {"message": "CoolPal Habit Tracker API is running!"}
 
 # Include the router in the main app
 app.include_router(api_router)
