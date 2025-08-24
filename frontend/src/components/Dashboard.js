@@ -99,11 +99,11 @@ const Dashboard = () => {
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-3">
-              <div className="p-2 bg-blue-600 rounded-lg">
-                <Target className="w-6 h-6 text-white" />
+              <div className="p-2 bg-white rounded-lg shadow-sm">
+                <img src="/coolpal-logo.png" alt="CoolPal" className="w-8 h-8" />
               </div>
               <div>
-                <h1 className="text-2xl font-bold text-gradient">HabitFlow</h1>
+                <h1 className="text-2xl font-bold text-gradient">CoolPal</h1>
                 <p className="text-sm text-slate-500">Welcome back, {user?.name}!</p>
               </div>
             </div>
